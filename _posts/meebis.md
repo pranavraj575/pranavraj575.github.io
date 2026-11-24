@@ -182,12 +182,12 @@ images:
 
 <div class="row mt-3">
   {% include img_light.liquid path="assets/img/aminals/meebis/scrunkly.jpg"     class="col img-spacing mt-0" imgclass="spotlight" %}
-  {% include img_light.liquid path="assets/img/aminals/meebis/princess.jpg"     class="col img-spacing mt-0" imgclass="spotlight" title="princess"                style="-ms-flex:0 0 30%;flex:0 0 30%; max-width:30%;display:block;" %}
-  {% include img_light.liquid path="assets/img/aminals/meebis/the_beast.jpg"    class="col img-spacing mt-0" imgclass="spotlight" title="the beast gorges itself" style="-ms-flex:0 0 30%;flex:0 0 30%; max-width:30%;display:block;" %}
+  {% include img_light.liquid path="assets/img/aminals/meebis/the_beast.jpg"    class="col img-spacing mt-0" imgclass="spotlight" title="the beast gorges itself" %}
 </div>
 <div class="row mt-2">
-  {% include img_light.liquid path="assets/img/aminals/meebis/yawn.gif"         class="col img-spacing mt-0" imgclass="spotlight" title="sleepy" style="-ms-flex:0 0 69%;flex:0 0 69%; max-width:69%;display:block;" %}
-  {% include img_light.liquid path="assets/img/aminals/meebis/cannibalism.jpg"  class="col img-spacing mt-0" imgclass="spotlight" title="cannibalism" %}
+  {% include img_light.liquid path="assets/img/aminals/meebis/yawn.gif"         class="col img-spacing mt-0" imgclass="spotlight" title="sleepy"      style="-ms-flex:0 0 49%;flex:0 0 49%; max-width:49%;display:block;" %}
+  {% include img_light.liquid path="assets/img/aminals/meebis/cannibalism.jpg"  class="col img-spacing mt-0" imgclass="spotlight" title="cannibalism" style="-ms-flex:0 0 22%;flex:0 0 22%; max-width:22%;display:block;" %}
+  {% include img_light.liquid path="assets/img/aminals/meebis/princess.jpg"     class="col img-spacing mt-0" imgclass="spotlight" title="princess" %}
 </div>
 
 <script>
