@@ -26,5 +26,9 @@ images:
   {% include img_light.liquid path="assets/img/aminals/crow_event/crow_event_hunt.jpg" title="CROW EVENT" class="col img-spacing mt-0" imgclass="spotlight" %}
   {% include img_light.liquid path="assets/img/aminals/crow_event/crow_event_hill.jpg" title="CROW EVENT" class="col img-spacing mt-0" imgclass="spotlight" %}
 </div>
+<div class="row mt-3">
+  {% include img_light.liquid path="assets/img/aminals/crow_event/tree_event0.jpg" title="CROW EVENT" class="col img-spacing mt-0" imgclass="spotlight" %}
+  {% include img_light.liquid path="assets/img/aminals/crow_event/tree_event1.jpg" title="CROW EVENT" class="col img-spacing mt-0" imgclass="spotlight" %}
+</div>
 
 </div>
